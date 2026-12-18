@@ -99,15 +99,15 @@ The deterministic checks used in the paper can flag SQL rewrites whose semantic 
 If you find this work useful in your research, please cite:
 
 ```bibtex
-@misc{dutta2026traceintegrityllmdata,
-      title={Trace Integrity for LLM Data Agents: A Vision for Auditable Structured Reasoning in Real-World Systems}, 
-      author={Srimonti Dutta and Akshata Kishore Moharir},
-      year={2026},
-      eprint={2608.26036},
-      archivePrefix={arXiv},
-      primaryClass={cs.AI},
-      url={https://arxiv.org/abs/2608.26036}, 
+@inproceedings{dutta2026trace,
+  title={Trace Integrity for LLM Data Agents: Auditing Structured-Data Computation Beyond Answer Accuracy in Real-World Systems},
+  author={Dutta, Srimonti and Moharir, Akshata Kishore},
+  booktitle={Proceedings of the AAAI Symposium Series},
+  volume={10},
+  number={1},
+  pages={1002--1010},
+  year={2026}
 }
 ```
 
-The paper is available on [arXiv](https://arxiv.org/abs/2608.26036).
+The paper is available on [AAAI papers repository](https://ojs.aaai.org/index.php/AAAI-SS/article/view/43519).
